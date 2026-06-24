@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#e6f4fd;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:1000px;
+    max-width:100%;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.calculator{
+    width:55%;
+    padding:40px;
+}
+
+.results{
+    width:45%;
+    background:#123247;
+    color:white;
+    padding:40px;
+    border-bottom-left-radius:80px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#123247;
+}
+
+.header a{
+    color:#777;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    color:#555;
+    font-weight:600;
+}
+
+.input-box{
+    display:flex;
+    border:1px solid #ccc;
+    border-radius:6px;
+    overflow:hidden;
+    margin-bottom:15px;
+}
+
+.input-box span{
+    background:#dceef7;
+    padding:5px;
+    font-weight:bold;
+}
+
+.input-box input{
+    flex:1;
+    border:none;
+    padding:14px;
+    outline:none;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+}
+
+.row > div{
+    flex:1;
+}
+
+.radio-card{
+    border:1px solid #ccc;
+    padding:15px;
+    border-radius:6px;
+    margin-bottom:12px;
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.calculate-btn{
+    background:#d8df27;
+    border:none;
+    padding:16px;
+    border-radius:40px;
+    width:100%;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.calculate-btn:hover{
+    opacity:.9;
+}
+
+.result-card{
+    width:100%;
+    text-align:left;
+    background:#0d2433;
+    padding:25px;
+    border-radius:10px;
+}
+
+.result-card h1{
+    color:#d8df27;
+    font-size:48px;
+    margin:15px 0;
+}
+
+.result-card h3{
+    margin-top:15px;
+}
+
+.result-card hr{
+    margin:20px 0;
+    border:none;
+    height:1px;
+    background:#555;
+}
+
+.empty-result h2{
+    margin-bottom:20px;
+}
+
+.empty-result p{
+    color:#c4d2da;
+    line-height:1.6;
+}
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .calculator,
+    .results{
+        width:100%;
+    }
+
+    .row{
+        flex-direction:column;
+    }
+
+    .results{
+        border-bottom-left-radius:0;
+    }
+
+}
